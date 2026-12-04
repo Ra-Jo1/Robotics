@@ -19,3 +19,6 @@ __pycache__/
 # Backup files
 *.save
 .vscode/
+build/
+install/
+log/

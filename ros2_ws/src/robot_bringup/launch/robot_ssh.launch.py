@@ -38,30 +38,30 @@ def generate_launch_description():
             }]
         ),
 
-        # Camera node
-        Node(
-            package='robot_perception',
-            executable='camera_node',
-            name='camera_node',
-            output='screen',
-        ),
+        # # Camera node
+        # Node(
+        #     package='robot_perception',
+        #     executable='camera_node',
+        #     name='camera_node',
+        #     output='screen',
+        # ),
 
-        # YOLO node
-        Node(
-            package='robot_perception',
-            executable='yolo_node',
-            name='yolo_node',
-            output='screen',
-        ),
+        # # YOLO node
+        # Node(
+        #     package='robot_perception',
+        #     executable='yolo_node',
+        #     name='yolo_node',
+        #     output='screen',
+        # ),
 
-        # Pick and place
-        Node(
-            package='robot_arm',
-            executable='pick_and_place_node',
-            name='pick_and_place_node',
-            output='screen',
-            parameters=[{'dry_run': False}]
-        ),
+        # # Pick and place
+        # Node(
+        #     package='robot_arm',
+        #     executable='pick_and_place_node',
+        #     name='pick_and_place_node',
+        #     output='screen',
+        #     parameters=[{'dry_run': False}]
+        # ),
 
         # PS4 joystick driver
         Node(
