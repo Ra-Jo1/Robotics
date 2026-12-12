@@ -4,7 +4,7 @@ https://github.com/user-attachments/assets/986889e5-43cf-476b-9fd7-15631018353a
 
 Overview :
 
-This repository reflects my ongoing career transition from **Data Engineering** to **Robotics Engineering**. After several years working with data pipelines, distributed systems, data migration, I have decided to pivot toward robotics.
+This repository reflects my ongoing career transition from Data Engineering to Robotics Engineering. After several years working with data pipelines, distributed systems, data migration, I have decided to pivot toward robotics.
 I’ve thought a lot about what I really want to do in the long term in my professional life, and what I wanted was to work with innovative, cutting-edge technology and integrate software into a robot that moves around in the real world. I firmly believe that certain technologies can positively improve our lives if used properly, and that humanoid robots will be among the technologies that contribute to this in the future.
 
 Background :
