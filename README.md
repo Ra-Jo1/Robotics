@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/986889e5-43cf-476b-9fd7-15631018353a
+
 Overview :
 
 This repository reflects my ongoing career transition from **Data Engineering** to **Robotics Engineering**. After several years working with data pipelines, distributed systems, data migration, I have decided to pivot toward robotics.
